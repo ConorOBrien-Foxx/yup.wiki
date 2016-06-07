@@ -23,3 +23,5 @@ Yup is a stack-based, esoteric language. It is part of my attempt to find a math
 | `#`     | Outputs top of stack as a number.                                 |
 
 And with these commands, I believe most operations can be calculated effectively.
+
+The comment is `` ` ``.
