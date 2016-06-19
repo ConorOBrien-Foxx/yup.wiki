@@ -12,7 +12,7 @@ Yup is a stack-based, esoteric language. It is part of my attempt to find a math
 | `~`     | Switches top two items on stack.                                  |
 | `:`     | Duplicates the top item on the stack.                             |
 | `-`     | Subtracts the top of stack from the second-to-top of stack.       |
-| `{`     | Begin while loop (while top of stack is not zero and is defined). |
+| `{`     | Begin while loop (while top of stack is positive and is defined). |
 | `}`     | End while loop.                                                   |
 | `$`     | Reverse the stack.                                                |
 | `[`     | Moves the bottom of the stack to the top of the stack.            |
