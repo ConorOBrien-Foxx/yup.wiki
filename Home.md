@@ -8,7 +8,7 @@ Yup is a stack-based, esoteric language. It is part of my attempt to find a math
 |---------|-------------------------------------------------------------------|
 | `0`     | Pushes 0 to the stack.                                            |
 | `e`     | Takes an argument `N` and pushes `exp(N)`.                        |
-| `|`     | Takes an argument `N` and pushes `ln(N)`.                         |
+| `\|`     | Takes an argument `N` and pushes `ln(N)`.                         |
 | `~`     | Switches top two items on stack.                                  |
 | `:`     | Duplicates the top item on the stack.                             |
 | `-`     | Subtracts the top of stack from the second-to-top of stack.       |
